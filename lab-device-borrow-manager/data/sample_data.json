@@ -1,0 +1,82 @@
+{
+  "records": [
+    {
+      "id": "REC-001",
+      "borrower_name": "张三",
+      "student_id": "2023001001",
+      "class_name": "计算机科学2301班",
+      "device_name": "Arduino开发板",
+      "device_id": "DEV-ARD-001",
+      "borrow_date": "2026-04-20",
+      "expected_return_date": "2026-04-27",
+      "actual_return_date": "2026-04-26",
+      "status": "已归还",
+      "notes": "用于单片机课程实验"
+    },
+    {
+      "id": "REC-002",
+      "borrower_name": "李四",
+      "student_id": "2023001002",
+      "class_name": "计算机科学2301班",
+      "device_name": "温度传感器模块",
+      "device_id": "DEV-SENSOR-001",
+      "borrow_date": "2026-04-25",
+      "expected_return_date": "2026-04-30",
+      "actual_return_date": "",
+      "status": "借用中",
+      "notes": "用于嵌入式系统课程设计"
+    },
+    {
+      "id": "REC-003",
+      "borrower_name": "王五",
+      "student_id": "2023002003",
+      "class_name": "电子工程2302班",
+      "device_name": "数字万用表",
+      "device_id": "DEV-METER-001",
+      "borrow_date": "2026-04-15",
+      "expected_return_date": "2026-04-22",
+      "actual_return_date": "",
+      "status": "逾期未还",
+      "notes": "用于电路实验"
+    },
+    {
+      "id": "REC-004",
+      "borrower_name": "赵六",
+      "student_id": "2023002004",
+      "class_name": "电子工程2302班",
+      "device_name": "示波器探头",
+      "device_id": "DEV-PROBE-001",
+      "borrow_date": "2026-04-28",
+      "expected_return_date": "2026-05-05",
+      "actual_return_date": "",
+      "status": "借用中",
+      "notes": "信号与系统实验使用"
+    },
+    {
+      "id": "REC-005",
+      "borrower_name": "孙七",
+      "student_id": "2023003005",
+      "class_name": "自动化2303班",
+      "device_name": "STM32开发板",
+      "device_id": "DEV-STM-001",
+      "borrow_date": "2026-04-10",
+      "expected_return_date": "2026-04-17",
+      "actual_return_date": "",
+      "status": "逾期未还",
+      "notes": "毕业设计使用"
+    },
+    {
+      "id": "REC-006",
+      "borrower_name": "周八",
+      "student_id": "2023003006",
+      "class_name": "自动化2303班",
+      "device_name": "直流稳压电源",
+      "device_id": "DEV-POWER-001",
+      "borrow_date": "2026-04-26",
+      "expected_return_date": "2026-05-03",
+      "actual_return_date": "2026-04-29",
+      "status": "已归还",
+      "notes": "用于电子制作"
+    }
+  ]
+}
